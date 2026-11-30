@@ -1,0 +1,8 @@
+,Accuracy prueba 2D
+Bayes ingenuo,0.8543
+LDA,0.8607
+QDA,0.8656
+Regresión logística,0.8609
+KNN (k=5),0.8244
+SVM lineal,0.8634
+SVM RBF,0.8661

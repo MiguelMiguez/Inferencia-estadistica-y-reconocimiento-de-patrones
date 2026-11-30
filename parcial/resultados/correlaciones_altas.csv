@@ -1,0 +1,22 @@
+Variable 1,Variable 2,r
+Area,ConvexArea,1.0
+Compactness,ShapeFactor3,0.999
+Perimeter,EquivDiameter,0.991
+AspectRatio,Compactness,-0.988
+Area,EquivDiameter,0.985
+ConvexArea,EquivDiameter,0.985
+Eccentricity,ShapeFactor3,-0.981
+AspectRatio,ShapeFactor3,-0.979
+Perimeter,MajorAxisLength,0.977
+Eccentricity,Compactness,-0.97
+Perimeter,ConvexArea,0.968
+Area,Perimeter,0.967
+MajorAxisLength,EquivDiameter,0.962
+Area,MinorAxisLength,0.952
+MinorAxisLength,ConvexArea,0.951
+MinorAxisLength,EquivDiameter,0.949
+MinorAxisLength,ShapeFactor1,-0.947
+MajorAxisLength,ConvexArea,0.933
+Area,MajorAxisLength,0.932
+AspectRatio,Eccentricity,0.924
+Perimeter,MinorAxisLength,0.913

@@ -1,0 +1,8 @@
+Class,Area,Perimeter,MajorAxisLength,MinorAxisLength,AspectRatio,Eccentricity,ConvexArea,EquivDiameter,Extent,Solidity,Roundness,Compactness,ShapeFactor1,ShapeFactor2,ShapeFactor3,ShapeFactor4
+BARBUNYA,5,0,0,39,0,8,5,1,0,199,50,0,0,0,2,21
+BOMBAY,522,500,379,522,0,1,522,522,1,44,0,0,510,0,0,71
+CALI,24,0,0,8,0,0,23,3,0,255,0,0,0,0,0,343
+DERMASON,0,0,0,0,0,6,0,0,0,51,10,0,23,0,0,17
+HOROZ,0,0,0,0,473,0,0,0,274,176,23,19,0,0,0,277
+SEKER,0,0,0,0,0,828,0,0,0,14,5,90,0,0,193,1
+SIRA,0,0,0,0,0,0,0,0,0,39,3,0,0,0,0,37
